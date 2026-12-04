@@ -1,0 +1,3 @@
+version=1.0.0
+date=2026-12-04
+notes=First official release: name and icon in Aurora, Aurora art, update check, database address setting.
