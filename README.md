@@ -46,13 +46,46 @@ Olympus 360 carries its own name and icon (title ID `FFFF0360`), so Aurora lists
    - copy the four files from **Aurora art\Asset files** in the zip (`GCFFFF0360.asset`, `GLFFFF0360.asset`, `BKFFFF0360.asset`, `SSFFFF0360.asset`) into `<Aurora>\Data\GameData\FFFF0360_xxxxxxxx\` (the folder starting with `FFFF0360_`, made by the scan), then restart Aurora; or
    - load the PNGs from **Aurora art\Pictures** with Aurora Asset Editor on a PC (cover, icon, banner, background, screenshots).
 
+## Quick start
+
+Five things to try first. **A** chooses, **B** goes back, and the bottom line of every screen shows the other buttons.
+
+1. **Put a save from a USB stick on your console.** *USB Saves* > pick the save > *Copy to an HDD profile* > pick the profile. Olympus signs it for your console and profile, so the game accepts it.
+2. **Download something from the Online Database.** *Online Database* > *Game saves* or *Mods and Patches* > the game > the item > **A**.
+   - A **save** asks where to go: *Install into an HDD profile* (signed for you) or *Copy to USB*.
+   - A **game patch** asks "Choose its settings and install now?": change the settings with **A**, then *Install with these settings*. *Remove* takes it out again.
+   - **Cheats** and **mod files** wait in the game's list (step 3).
+3. **Use cheats, mods and patches.** *HDD Saves* > pick a profile, then:
+   - **X (Cheats)** > the game > tick cheats with **A** > **X** applies them > pick the save. Olympus backs the save up first.
+   - **A (Mods & Patches)** > the game > the item > install, change its settings, or remove it.
+4. **Unlock or lock achievements.** *Trophies* > the profile > the game > **A** ticks or unticks, **X** ticks all, **START** saves. Olympus backs up the whole profile first.
+5. **Back everything up.** *Tools* > *Back up all saves of a profile*. Any backup can be put back with *Restore a backup* on the save.
+
 ## Online Database
 
 Olympus reads the [Olympus 360 Online Database](https://github.com/VEXN0IR/Olympus360-Database) directly. Every download is checked against the database's list (size and SHA-1) before it's used.
 
 - **No internet on the console?** On a PC: *Code > Download ZIP* on the database page, unzip, copy its `saves` and `mods` folders to `USB:\Olympus360\Database\`.
-- **Share your own:** on a save, choose *Export for the database* (your console ID, profile ID, device ID and signature are removed), then upload the zip on the database page: *Issues > New issue > Upload*.
+- **Share your own:** saves, cheats, mods and game patches can be uploaded by anyone with a GitHub account. For a save: *HDD Saves* > profile > **Y** (*All saves*) > the save > *Export for the database* (your console ID, profile ID, device ID and signature are removed; the zip goes to `USB:\Olympus360\Uploads\`). Then **[upload it here](https://github.com/VEXN0IR/Olympus360-Database/issues/new?template=upload.yml)** and fill in the form. A checker replies within minutes; once it's approved it's in Olympus for everyone. Step by step: [the database's README](https://github.com/VEXN0IR/Olympus360-Database#uploading).
 - **Your own database:** put its address (the folder that holds `saves` and `mods`) on the first line of `Olympus360\database_url.txt`, then *Settings > Online Database > CUSTOM ADDRESS*.
+
+## Questions and problems
+
+**Which consoles?** Any Xbox 360 that runs homebrew: RGH / JTAG, or Peer Pressure.
+
+**"GitHub not reached" in the Online Database.** *Tools* > *Network test (for the Online Database)* shows which step fails. Anything that blocks `raw.githubusercontent.com` on your console or network stops the download. Use the database without the internet instead: see *Online Database* below.
+
+**My game isn't under Mods & Patches.** Original Xbox games need to be a folder with `default.xbe` in it, on the hard drive or a USB stick (for example `Hdd1:\Games\Grand Theft Auto - Vice City xbox\`). Mod files for Xbox 360 games need the game installed as a folder too, not as Games on Demand. Press **X** (*Find games again*) in the games list after adding a game.
+
+**Where do cheats come from?** The Online Database, or write your own `.savepatch` (format: [FORMAT.md](https://github.com/VEXN0IR/Olympus360-Database/blob/main/FORMAT.md#savepatch)) and put it in `Hdd1:\Olympus360\Patches\<TITLEID>.savepatch`. The format is Apollo's, but Apollo's own cheat lists are for PS3 / PS4 games, so they don't fit Xbox 360 saves.
+
+**Where's a game's title ID?** On any of its saves: *Details* shows "Title ID: 5454081A".
+
+**"The profile can't be read."** That profile is signed in. Sign it out (in Aurora), start Olympus again and retry.
+
+**360 GTA VC+ Checkpoints won't install.** It changes a file in a subfolder (`data\main.scm`), which needs Olympus 1.1 or newer.
+
+**Something went wrong.** Your backups are in `Hdd1:\Olympus360\Backups\` (*Restore a backup* on the save). Please report it on **[Issues](https://github.com/VEXN0IR/Olympus360/issues)** with the log file `Hdd1:\Olympus360\olympus360.log` attached.
 
 ## Safety
 
