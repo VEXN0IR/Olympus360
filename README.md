@@ -19,7 +19,7 @@ For Xbox 360 consoles running **RGH / JTAG** or **Peer Pressure**. Built only wi
 | **USB Saves** | Copy saves from a USB stick into an HDD profile, signed for this console — plus cheats, extract/import, verify, resign, back up and export. |
 | **Trophies** | Achievement editor: lock and unlock achievements, with the achievement pictures taken from the game's own files. |
 | **Online Database** | Saves, cheats (`.savepatch`), mod files and game patches shared by other players, downloaded over HTTPS straight from GitHub. Works from a USB copy without the internet. |
-| **Game patches** | Patches with settings that change a game and come out again cleanly — e.g. **360 GTA SA+** and **Weazel Audio Injector 360** for the original Xbox *GTA San Andreas*. |
+| **Game patches** | Patches with settings that change a game and come out again cleanly — e.g. **360 GTA SA+** and **Weazel Audio Injector 360** for the original Xbox *GTA San Andreas*, **360 GTA VC+** and **360 GTA VC+ Checkpoints** for *GTA Vice City*. Since 1.1 a patch can also change a file in a game's subfolder (like `data\main.scm`). |
 | **Tools** | Console info & self-test, back up / export / resign all saves of a profile, network test, check for updates. |
 
 <p align="center">
@@ -29,7 +29,7 @@ For Xbox 360 consoles running **RGH / JTAG** or **Peer Pressure**. Built only wi
 
 ## Install
 
-1. Download `Olympus360_v1.0.0.zip` from **[Releases](https://github.com/VEXN0IR/Olympus360/releases/latest)** and unzip it.
+1. Download `Olympus360_v1.1.0.zip` from **[Releases](https://github.com/VEXN0IR/Olympus360/releases/latest)** and unzip it.
 2. Copy the `Olympus360` folder to your console, e.g. `Hdd1:\Apps\Olympus360\` (anywhere on the hard drive or a USB stick works).
 3. Launch `default.xex` from Aurora or any file manager.
 

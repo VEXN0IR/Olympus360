@@ -2,6 +2,11 @@
 
 Created by **V£XNØIR**. Newest first.
 
+## 1.1.0 — 2026-12-06 — game patches for files in subfolders
+- A game patch can now change a file below the game's folder, such as `data\main.scm`, as well as `default.xbe`. The untouched copy (`.olympus_original`) and the list of installed patches sit next to that file. Nothing above the game's folder or on another drive can be named.
+- First user: **360 GTA VC+ Checkpoints**, Definitive Edition-style mission checkpoints for Vice City.
+- Olympus 1.0 shows such patches but refuses to install them, so update to 1.1 for them.
+
 ## 1.0.0 — 2026-12-04 — first official release
 - **Name and icon of its own.** Olympus 360 now carries its own title data (title ID `FFFF0360`), so Aurora and the dashboard list it as "Olympus 360" with the gold medallion icon, the way XeXMenu shows up.
 - **Aurora art.** Cover (box art with front, spine and back), icon, banner, background and six screenshots, as ready-made Aurora `.asset` files and as PNGs for Aurora Asset Editor.
