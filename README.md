@@ -4,7 +4,7 @@
 
 **The save manager for your Xbox 360** — created by **V£XNØIR**.
 
-Inspired by Apollo Save Tool on the PS4/PS3: back up, copy, resign and fix your saves, edit achievements, apply cheats, and get saves, cheats, mods and game patches straight from the [Online Database](https://github.com/VEXN0IR/Olympus360-Database) on GitHub.
+Inspired by Apollo Save Tool on the PS4/PS3: back up, copy, resign and fix your saves, edit achievements, apply cheats, and get saves, cheats, mods, game patches and ported mods straight from the [Online Database](https://github.com/VEXN0IR/Olympus360-Database) on GitHub.
 For Xbox 360 consoles running **RGH / JTAG** or **Peer Pressure**. Built only with open-source tools — no Xbox 360 SDK.
 
 **[⬇ Download the latest version (Releases)](https://github.com/VEXN0IR/Olympus360/releases/latest)** · [Changelog](CHANGELOG.md) · [Online Database](https://github.com/VEXN0IR/Olympus360-Database)
@@ -17,8 +17,9 @@ For Xbox 360 consoles running **RGH / JTAG** or **Peer Pressure**. Built only wi
 |---|---|
 | **HDD Saves** | Pick a profile, then **A** Mods & Patches, **X** Cheats or **Y** All saves. Every save: apply cheats, copy to another profile, export to USB, back up, restore, extract and import files, verify hashes & signature, rehash & resign, details, export for the database. |
 | **USB Saves** | Copy saves from a USB stick into an HDD profile, signed for this console — plus cheats, extract/import, verify, resign, back up and export. |
-| **Trophies** | Achievement editor: lock and unlock achievements, with the achievement pictures taken from the game's own files. |
-| **Online Database** | Saves, cheats (`.savepatch`), mod files and game patches shared by other players, downloaded over HTTPS straight from GitHub. Works from a USB copy without the internet. |
+| **Trophies** | Achievement editor: lock and unlock achievements, with the achievement pictures taken from the game's own files. New in 1.5: **avatar awards** (**Y** on a game) — unlock the clothes and props a game gives your avatar, from the profile or from the game's own files. |
+| **Online Database** | Saves, cheats (`.savepatch`), mod files and game patches shared by other players, downloaded over HTTPS straight from GitHub. Works from a USB copy without the internet. New in 1.5: **original Xbox saves**, copied to where the 360's backward compatibility keeps them. |
+| **Ported mods** | New in 1.2: PC/PS2 mods converted for a 360 game (e.g. with BullyPort360), even ones that change multi-gigabyte files like Bully's `Stream\World.img`. Olympus shows the mod's source, port tool, credits, warnings and the space it needs; downloads its data from GitHub Releases straight to the drive (resumable, SHA-256 checked); applies small deltas against your own untouched files; moves every original into a backup folder; and puts them all back with **Remove** — even after a power cut. Mods can come with **presets** you switch any time, and Black Ops II GSC mods install into **PaP Loader**'s folder, with a file check and the loader's signed **run logs** (view, copy to USB). |
 | **Game patches** | Patches with settings that change a game and come out again cleanly — e.g. **360 GTA SA+** and **Weazel Audio Injector 360** for the original Xbox *GTA San Andreas*, **360 GTA VC+** and **360 GTA VC+ Checkpoints** for *GTA Vice City*. Since 1.1 a patch can also change a file in a game's subfolder (like `data\main.scm`). |
 | **Tools** | Console info & self-test, back up / export / resign all saves of a profile, network test, check for updates. |
 
@@ -29,7 +30,7 @@ For Xbox 360 consoles running **RGH / JTAG** or **Peer Pressure**. Built only wi
 
 ## Install
 
-1. Download `Olympus360_v1.1.0.zip` from **[Releases](https://github.com/VEXN0IR/Olympus360/releases/latest)** and unzip it.
+1. Download `Olympus360_v1.5.0.zip` from **[Releases](https://github.com/VEXN0IR/Olympus360/releases/latest)** and unzip it.
 2. Copy the `Olympus360` folder to your console, e.g. `Hdd1:\Apps\Olympus360\` (anywhere on the hard drive or a USB stick works).
 3. Launch `default.xex` from Aurora or any file manager.
 
@@ -58,7 +59,7 @@ Five things to try first. **A** chooses, **B** goes back, and the bottom line of
 3. **Use cheats, mods and patches.** *HDD Saves* > pick a profile, then:
    - **X (Cheats)** > the game > tick cheats with **A** > **X** applies them > pick the save. Olympus backs the save up first.
    - **A (Mods & Patches)** > the game > the item > install, change its settings, or remove it.
-4. **Unlock or lock achievements.** *Trophies* > the profile > the game > **A** ticks or unticks, **X** ticks all, **START** saves. Olympus backs up the whole profile first.
+4. **Unlock or lock achievements.** *Trophies* > the profile > the game > **A** ticks or unticks, **X** ticks all, **START** saves. Olympus backs up the whole profile first. **Y** opens the game's **avatar awards** (same keys).
 5. **Back everything up.** *Tools* > *Back up all saves of a profile*. Any backup can be put back with *Restore a backup* on the save.
 
 ## Online Database
@@ -93,12 +94,13 @@ Olympus reads the [Olympus 360 Online Database](https://github.com/VEXN0IR/Olymp
 - Backups go to `Hdd1:\Olympus360\Backups\` and are never overwritten; *Restore a backup* puts one back.
 - Game patches keep the untouched game file and rebuild from it every time; *Remove* gives back the original exactly. Mods back up every file they replace.
 - A profile's encrypted Account file is never opened or copied.
-- Achievements changed with Olympus are sent to Xbox Live the next time the profile signs in, and Microsoft has reset gamerscores and flagged accounts for edited achievements. Use an offline profile if that matters to you.
+- Achievements and avatar awards changed with Olympus are sent to Xbox Live the next time the profile signs in, and Microsoft has reset gamerscores and flagged accounts for edited achievements. Use an offline profile if that matters to you.
+- Avatar awards unlock in the profile; the item itself (clothes or prop) is downloaded by the dashboard from Xbox Live, if Microsoft still serves it.
 
 ## Credits
 
 - **Olympus 360 Save Tool — created by V£XNØIR.**
 - Inspired by [Apollo Save Tool](https://github.com/bucanero/apollo-ps4) by bucanero; its `.savepatch` cheat format is used here.
-- Built from scratch and with open-source tools only: clang / LLVM, Python, Pillow. XEX and console details from the open-source [Xenia](https://github.com/xenia-project/xenia) project. HTTPS is Olympus' own TLS 1.2, written from the RFCs; trusted roots from the Mozilla CA store. Font: TeX Gyre Pagella (GUST Font License).
+- Built from scratch and with open-source tools only: clang / LLVM, Python, Pillow. XEX and console details from the open-source [Xenia](https://github.com/xenia-project/xenia) project; the PEC and avatar award formats as in the open-source [Velocity](https://github.com/hetelek/Velocity) tool, and the layout of a game's avatar award list from [ROM Properties](https://github.com/GerbilSoft/rom-properties). HTTPS is Olympus' own TLS 1.2, written from the RFCs; trusted roots from the Mozilla CA store. Font: TeX Gyre Pagella (GUST Font License).
 
 Olympus 360 is free homebrew. It is not made, endorsed or supported by Microsoft. Xbox and Xbox 360 are trademarks of Microsoft.
