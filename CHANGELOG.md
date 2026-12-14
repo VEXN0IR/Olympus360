@@ -2,6 +2,15 @@
 
 Created by **V£XNØIR**. Newest first.
 
+## 1.5.1 — 2026-12-13 — PaP Loader in one step, on every modded 360
+- **PaP Loader from the Online Database.** *Online Database* > *Mods and Patches* > *Call of Duty: Black Ops II* > **PaP Loader** > Install. Or just install a BO2-SR mod: when PaP Loader is missing, Olympus offers it first, then carries on. Olympus sets it up the way your console loads plugins:
+  - **Peer Pressure:** `PaPLoader.xex` and `415608c3.ini` go in `Hdd1:\PeerPressure\SideLoading` (a different `415608c3.ini` already there is backed up first).
+  - **RGH / JTAG and BadUpdate with XeUnshackle (Dash Launch):** the plugin goes in `Hdd1:\PaPLoader`, and one line (`pluginN = Hdd:\PaPLoader\PaPLoader_DL.xex`) goes in each `launch.ini` found on the hard drive and USB drives, in the first free plugin slot. Each `launch.ini` is backed up to `Olympus360\Backups\launch.ini` first, and nothing else in it changes. Restart the console afterwards. (FreeMyXe can't load plugins.)
+  - **Remove** takes it all out again and puts a backed-up `415608c3.ini` back. Your scripts, run logs and personal bests stay.
+- **Only V£XNØIR's PaP Loader.** The database only takes a PaP Loader signed with his private key, and Olympus checks that signature and every file's SHA-256 again before installing anything. Nobody else can push a program through the database.
+- **PaP Loader 1.4.0** works on Peer Pressure, RGH / JTAG and BadUpdate, and it stays off while any profile is signed in to Xbox Live: mods only work offline and in System Link.
+- The mod screen of a PaP Loader mod says whether PaP Loader is installed, and how.
+
 ## 1.5.0 — 2026-12-13 — avatar awards, original Xbox saves, a content update
 - **Avatar awards.** *Trophies* > the profile > the game > **Y** lists the game's avatar awards (the clothes and props a game gives your avatar): the ones already on the profile, plus the game's own list read from its files when it's installed on your drives. **A** unlocks or locks one, **X** all, **START** saves. Olympus writes the profile's avatar award file (`PEC`, made when the profile has none yet), signs it with this console, and keeps the award counts on the dashboard right; the whole profile is backed up first.
   The award then shows in the avatar editor. The item itself is downloaded by the dashboard from Xbox Live; whether Microsoft still serves it can't be tested from here.

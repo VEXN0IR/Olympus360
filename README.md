@@ -5,7 +5,7 @@
 **The save manager for your Xbox 360** — created by **V£XNØIR**.
 
 Inspired by Apollo Save Tool on the PS4/PS3: back up, copy, resign and fix your saves, edit achievements, apply cheats, and get saves, cheats, mods, game patches and ported mods straight from the [Online Database](https://github.com/VEXN0IR/Olympus360-Database) on GitHub.
-For Xbox 360 consoles running **RGH / JTAG** or **Peer Pressure**. Built only with open-source tools — no Xbox 360 SDK.
+For Xbox 360 consoles running **RGH / JTAG**, **Peer Pressure** or **BadUpdate**. Built only with open-source tools — no Xbox 360 SDK.
 
 **[⬇ Download the latest version (Releases)](https://github.com/VEXN0IR/Olympus360/releases/latest)** · [Changelog](CHANGELOG.md) · [Online Database](https://github.com/VEXN0IR/Olympus360-Database)
 
@@ -18,7 +18,7 @@ For Xbox 360 consoles running **RGH / JTAG** or **Peer Pressure**. Built only wi
 | **HDD Saves** | Pick a profile, then **A** Mods & Patches, **X** Cheats or **Y** All saves. Every save: apply cheats, copy to another profile, export to USB, back up, restore, extract and import files, verify hashes & signature, rehash & resign, details, export for the database. |
 | **USB Saves** | Copy saves from a USB stick into an HDD profile, signed for this console — plus cheats, extract/import, verify, resign, back up and export. |
 | **Trophies** | Achievement editor: lock and unlock achievements, with the achievement pictures taken from the game's own files. New in 1.5: **avatar awards** (**Y** on a game) — unlock the clothes and props a game gives your avatar, from the profile or from the game's own files. |
-| **Online Database** | Saves, cheats (`.savepatch`), mod files and game patches shared by other players, downloaded over HTTPS straight from GitHub. Works from a USB copy without the internet. New in 1.5: **original Xbox saves**, copied to where the 360's backward compatibility keeps them. |
+| **Online Database** | Saves, cheats (`.savepatch`), mod files and game patches shared by other players, downloaded over HTTPS straight from GitHub. Works from a USB copy without the internet. New in 1.5: **original Xbox saves**, copied to where the 360's backward compatibility keeps them. New in 1.5.1: **PaP Loader** for *Black Ops II*, installed in one step for Peer Pressure or as a Dash Launch plugin (RGH/JTAG, BadUpdate) - only the copy signed by V£XNØIR. |
 | **Ported mods** | New in 1.2: PC/PS2 mods converted for a 360 game (e.g. with BullyPort360), even ones that change multi-gigabyte files like Bully's `Stream\World.img`. Olympus shows the mod's source, port tool, credits, warnings and the space it needs; downloads its data from GitHub Releases straight to the drive (resumable, SHA-256 checked); applies small deltas against your own untouched files; moves every original into a backup folder; and puts them all back with **Remove** — even after a power cut. Mods can come with **presets** you switch any time, and Black Ops II GSC mods install into **PaP Loader**'s folder, with a file check and the loader's signed **run logs** (view, copy to USB). |
 | **Game patches** | Patches with settings that change a game and come out again cleanly — e.g. **360 GTA SA+** and **Weazel Audio Injector 360** for the original Xbox *GTA San Andreas*, **360 GTA VC+** and **360 GTA VC+ Checkpoints** for *GTA Vice City*. Since 1.1 a patch can also change a file in a game's subfolder (like `data\main.scm`). |
 | **Tools** | Console info & self-test, back up / export / resign all saves of a profile, network test, check for updates. |
@@ -30,7 +30,7 @@ For Xbox 360 consoles running **RGH / JTAG** or **Peer Pressure**. Built only wi
 
 ## Install
 
-1. Download `Olympus360_v1.5.0.zip` from **[Releases](https://github.com/VEXN0IR/Olympus360/releases/latest)** and unzip it.
+1. Download `Olympus360_v1.5.1.zip` from **[Releases](https://github.com/VEXN0IR/Olympus360/releases/latest)** and unzip it.
 2. Copy the `Olympus360` folder to your console, e.g. `Hdd1:\Apps\Olympus360\` (anywhere on the hard drive or a USB stick works).
 3. Launch `default.xex` from Aurora or any file manager.
 
@@ -72,7 +72,7 @@ Olympus reads the [Olympus 360 Online Database](https://github.com/VEXN0IR/Olymp
 
 ## Questions and problems
 
-**Which consoles?** Any Xbox 360 that runs homebrew: RGH / JTAG, or Peer Pressure.
+**Which consoles?** Any Xbox 360 that runs homebrew: RGH / JTAG, Peer Pressure, or BadUpdate.
 
 **"GitHub not reached" in the Online Database.** *Tools* > *Network test (for the Online Database)* shows which step fails. Anything that blocks `raw.githubusercontent.com` on your console or network stops the download. Use the database without the internet instead: see *Online Database* below.
 
